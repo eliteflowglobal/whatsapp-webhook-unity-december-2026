@@ -1,0 +1,13 @@
+{
+  "name": "com.eliteflowglobal.whatsapp-webhook",
+  "version": "1.0.0",
+  "displayName": "WhatsApp Webhook Helpers",
+  "description": "Small Unity helpers for classifying WhatsApp webhook events.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "author": {
+    "name": "Eliteflow Global Pvt Ltd",
+    "url": "https://eliteflowglobal.com"
+  },
+  "keywords": ["whatsapp", "webhook", "messaging"]
+}
